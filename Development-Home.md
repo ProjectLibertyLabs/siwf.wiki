@@ -22,7 +22,7 @@ Releasing and testing SIWFv1 is different. The V1 code still uses pnpm at the ro
 ```npm run build && npm run pack```
 1. Test the siwf package. In Gateway's `package.json`, replace the siwfv2 line: 
 ```diff
--    "@projectlibertylabs/siwfv1": "v2.3.5",
+-    "@projectlibertylabs/siwfv1": "v1.2.3",
 +    "@projectlibertylabs/siwfv1": "file://../siwf/packages/siwf/dist/projectlibertylabs-siwf-0.0.0.tgz",
 ```
 7. Run `npm install` in gateway root directory.
@@ -34,3 +34,19 @@ Releasing and testing SIWFv1 is different. The V1 code still uses pnpm at the ro
     - Verify also by manually entering a signature. For example, by using the PolkadotUI to [sign and verify](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2F0.rpc.testnet.amplica.io#/signing) a payload.
 1. Test in Gateway:
     - build, npm pack and npm install this package into `<gateway checkout>/node_modules/ProjectLibertyLabs/siwfv2`, then follow the instructions in gateway for building and running it.
+
+## V2 Manual Testing
+V2 testing will be much the same, except to verify signature generation, mdbook is built and run.  
+1. Follow the directions for building mdbook, as outlined in the current README.
+1. Run `mdbook serve`
+1. Perform the same signature generation tests as noted in V1 Manual Testing.
+
+Perform v2 testing for Gateway with similar steps; first with `npm run build && npm run pack`, then:
+1. In Gateway's `package.json`, replace the siwfv2 line: 
+```diff
+-    "@projectlibertylabs/siwfv2": "v2.3.5",
++    "@projectlibertylabs/siwfv2": "file://../siwf/packages/siwf/dist/projectlibertylabs-siwf-0.0.0.tgz",
+```
+2. Run `npm install` in gateway root directory.
+1. Follow the instructions in Gateway to build and run account-api app locally (not Docker).
+1. Visit the swagger docs endpoint at http://localhost:3000/docs/swagger and execute a _siwfv2_ endpoint example, verifying that it does not fail.
