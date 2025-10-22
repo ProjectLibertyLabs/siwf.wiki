@@ -4,7 +4,7 @@ This is primarily for active developers of this repo. This information is not gu
 ## Releases
 For now there are still consumers of the SIWFv1 functionality by users of [Frequency Gateway](https://github.com/ProjectLibertyLabs/gateway).  Until then, whenever there are updates to the polkadot dependencies for SIWFv2, there must also be a companion v1 release. This is because Gateway uses both v1 and v2, and the polkadot libraries have to match everywhere. The occasional security updates will also need to happen for v1.
 
-The SIWFv2 release process is like a typical GitHub release process, whereby a new release tag is created, and the release is automatically published to npm.
+The SIWFv2 release process is like a typical GitHub release process, whereby a new release tag is created from `main` branch, and the release is automatically published to npm.
 
 The SIWFv1 release process requires some extra steps. The V1 code still uses pnpm at the root, so please be sure to read those old READMEs for building and installing.
 
