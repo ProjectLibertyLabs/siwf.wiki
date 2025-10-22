@@ -29,8 +29,8 @@ Releasing and testing SIWFv1 is different. The V1 code still uses pnpm at the ro
 1. Follow the instructions in Gateway to build and run account-api app locally (not Docker).
 1. Visit the swagger docs endpoint at [http://localhost:3000/docs/swagger](http://localhost:3000/docs/swagger) and execute the siwfv1 endpoint example, verifying that this does not fail.
 1. Having verified that all the above was successful, push the branch.
-- Verify with a Polkadot-compatible wallet that you can generate a signed request
-- Verify also with Metamask
-- Verify also by manually entering a signature. For example, by using the PolkadotUI to [sign and verify](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2F0.rpc.testnet.amplica.io#/signing) a payload.
+    - Verify with a Polkadot-compatible wallet that you can generate a signed request
+    - Verify also with Metamask
+    - Verify also by manually entering a signature. For example, by using the PolkadotUI to [sign and verify](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2F0.rpc.testnet.amplica.io#/signing) a payload.
 1. Test in Gateway:
-  - build, npm pack and npm install this package into `<gateway checkout>/node_modules/ProjectLibertyLabs/siwfv2`, then follow the instructions in gateway for building and running it.
+    - build, npm pack and npm install this package into `<gateway checkout>/node_modules/ProjectLibertyLabs/siwfv2`, then follow the instructions in gateway for building and running it.
