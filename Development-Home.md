@@ -11,7 +11,7 @@ Releasing and testing SIWFv1 is different. The V1 code still uses pnpm at the ro
 1. Branch from the last `v1` release tag.
 1. Perform necessary updates to the new branch and commit. 
 1. Verify v1 is working by following the steps in [V1 Manual Testing](#v1_manual_testing)
-1. [On the SIWF New release page](https://github.com/ProjectLibertyLabs/siwf/releases/new), enter a new release tag **and set the target to your new v1 branch**, NOT `main`~.  If you are sure enough about this branch working, make it an official release. Otherwise, add an rc number at the end and check "Set as a pre-release" then publish. Note that Pre-releases aren't published to npm.
+1. [On the SIWF New release page](https://github.com/ProjectLibertyLabs/siwf/releases/new), enter a new release tag **and set the target to your new v1 branch**, NOT `main`.  If you are sure enough about this branch working, make it an official release. Otherwise, add an rc number at the end and check "Set as a pre-release" then publish. Note that Pre-releases aren't published to npm.
 1. Once it's published to npm, verify again by installing the new package version into a local Gateway repo.
 1. Create a PR in Gateway to use the new version when needed.
  
